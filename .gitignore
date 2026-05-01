@@ -1,0 +1,40 @@
+# Compiled Object files
+*.o
+*.obj
+
+# Executables
+*.exe
+*.out
+*.app
+example-abk
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Log files
+*.log
+*.LOG
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+tags
+
+# OS files
+.DS_Store
+Thumbs.db
+*.Zone.Identifier
+.~lock.*
+
+# SVN directories (old version control)
+.svn/
+
+# Backup files
+*~
+*.bak
